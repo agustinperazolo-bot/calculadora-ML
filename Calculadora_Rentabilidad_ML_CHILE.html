@@ -383,7 +383,7 @@
 <script>
 /* ===== Calculadora ML CHILE · Chileteca ===== */
 const DATA={
-  precios_al:"22-10-2026",
+  precios_al:"16-12-2026",
   ventas_al:"14-12-2026",
   fuente_ventas:"CHILE - Finance 2026 › data_FULL (stock Full + vtas 30d) · data_7d (vtas 7d todas las publicaciones) · COLECTA (a enviar)",
   /* por SKU: full=está en Full · v30=vtas 30d (solo Full) · v7=vtas 7d · aptas/camino=stock Full · env=a enviar (COLECTA) */
@@ -391,17 +391,17 @@ const DATA={
 };
 /* Presets por publicación. joya = costo joya + nacionalización (+ flete) en CLP. est:true = costo estimado */
 const P={
-  "nudo_full":     {n:"COLLAR NUDO · Novia",          canal:"FULL",    mlc:"MLC1852593957", precio:28490, joya:6210, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "2cora_full":    {n:"COLLAR 2 CORAZONES · MDV",     canal:"FULL",    mlc:"MLC2238396257", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "forever_full":  {n:"COLLAR FOREVER · Esposa",      canal:"FULL",    mlc:"MLC2306029979", precio:24990, joya:3556, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "anillo_full":   {n:"ANILLO JUNTAS + FRASCO",       canal:"FULL",    mlc:"MLC4018752600", precio:19790, joya:3882, caja:0,    tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "pulsnudo2_full":{n:"2x PULSERA NUDO + FRASCO",     canal:"FULL",    mlc:"MLC2275658901", precio:18990, joya:4041, caja:0,    tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "pulsnudo_full": {n:"PULSERA NUDO · Hermana",       canal:"FULL",    mlc:"MLC1909591173", precio:17099, joya:880,  caja:1850, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300},
+  "nudo_full":     {n:"COLLAR NUDO · Novia",          canal:"FULL",    mlc:"MLC1852593957", precio:34570, joya:6210, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "2cora_full":    {n:"COLLAR 2 CORAZONES · Esposa",     canal:"FULL",    mlc:"MLC4472430296", precio:34570, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "forever_full":  {n:"COLLAR FOREVER · Esposa",      canal:"FULL",    mlc:"MLC2306029981", precio:29500, joya:3556, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "anillo_full":   {n:"ANILLO JUNTAS + FRASCO",       canal:"FULL",    mlc:"MLC4018752600", precio:24740, joya:3882, caja:0,    tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "pulsnudo2_full":{n:"2x PULSERA NUDO + FRASCO",     canal:"FULL",    mlc:"MLC2275658901", precio:22300, joya:4041, caja:0,    tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "pulsnudo_full": {n:"PULSERA NUDO · Hermana",       canal:"FULL",    mlc:"MLC1909591173", precio:19999, joya:880,  caja:1850, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300},
   "cruz_full":     {n:"PULSERA CRUZ COMUNIÓN",        canal:"FULL",    mlc:"MLC1909735433", precio:17099, joya:875,  caja:1800, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300, fee:16},
-  "olita_nf":      {n:"PULSERA OLITA · Recordatorio", canal:"NO FULL", mlc:"MLC4465618404", precio:20990, joya:4656, caja:1800, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300},
-  "hija_nf":       {n:"COLLAR HIJA plata 925",        canal:"NO FULL", mlc:"MLC2764152950", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
-  "leon_nf":       {n:"CADENA LEÓN Hija/Papá",        canal:"NO FULL", mlc:"MLC1777543087", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
-  "mama_nf":       {n:"COLLAR MAMÁ plata 925",        canal:"NO FULL", mlc:"MLC1479772629", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
+  "olita_nf":      {n:"PULSERA OLITA · Amiga", canal:"NO FULL", mlc:"MLC4465528376", precio:24631, joya:4656, caja:1800, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300},
+  "hija_nf":       {n:"COLLAR HIJA plata 925",        canal:"NO FULL", mlc:"MLC2764152950", precio:31990, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
+  "leon_nf":       {n:"CADENA LEÓN Hija/Papá",        canal:"NO FULL", mlc:"MLC1777543087", precio:31990, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
+  "mama_nf":       {n:"COLLAR MAMÁ plata 925",        canal:"NO FULL", mlc:"MLC1479772629", precio:29090, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
   "hombre_nf":     {n:"COLLAR ACERO HOMBRE",          canal:"NO FULL", mlc:"MLC2762514940", precio:19990, joya:1600, caja:500,  tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
   "futbol_nf":     {n:"COLLAR ACERO FÚTBOL niño",     canal:"NO FULL", mlc:"MLC2762476256", precio:19990, joya:1600, caja:500,  tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true}
 };
