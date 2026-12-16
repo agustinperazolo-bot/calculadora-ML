@@ -246,13 +246,13 @@
       <select id="prod"></select>
       <span class="tag" id="canalTag"></span>
       <span class="usd">Comisión % <input type="number" id="fee" value="20" step="0.5"></span>
-      <span class="usd">USD/CLP <input type="number" id="usd" value="981" step="1"></span>
+      <span class="usd">USD/CLP <input type="number" id="usd" value="1016" step="1"></span>
     </div>
   </header>
   <nav class="jump"><a href="#secVentas">🛒 Ventas y stock</a><a href="#secRank">🏆 Ranking COGS</a><a href="#wfChart">💧 Cascada</a><a href="#cmpChart">📈 Comparativa</a></nav>
   <div class="card">
     <h2>🏆 Productos Chileteca · elegí con un toque <span class="sum pos" id="pgSum">ranking</span></h2>
-    <div class="psort"><span class="lbl">Ordenar por</span><button type="button" class="tbtn" data-s="gan">💰 Ganancia / mes</button><button type="button" class="tbtn sel" data-s="pct">% Margen</button><button type="button" class="tbtn" data-s="ven">🛒 Ventas</button><button type="button" class="tbtn" data-s="uni">Ganancia / u</button><button type="button" class="tbtn" data-s="pre">Precio</button>
+    <div class="psort"><span class="lbl">Ordenar por</span><button type="button" class="tbtn sel" data-s="gan">💰 Ganancia / mes</button><button type="button" class="tbtn" data-s="pct">% Margen</button><button type="button" class="tbtn" data-s="ven">🛒 Ventas</button><button type="button" class="tbtn" data-s="uni">Ganancia / u</button><button type="button" class="tbtn" data-s="pre">Precio</button><span class="lbl" style="margin-left:10px">Ventas</span><button type="button" class="tbtn bsel sel" data-b="30d" title="Vtas 30d reales (Full); No Full proyectado desde 7d">30 días</button><button type="button" class="tbtn bsel" data-b="7d" title="Ritmo de los últimos 7 días ×30/7">Ritmo 7d</button>
       <span class="flt"><button type="button" class="tbtn sel" data-f="all">Todos</button><button type="button" class="tbtn" data-f="full">Full</button><button type="button" class="tbtn" data-f="nf">No Full</button></span></div>
     <div class="pgrid2" id="prodGrid"></div>
   </div>
@@ -307,7 +307,7 @@
           <div class="metric"><div class="ml">Costo total por unidad</div><div class="mv" id="m_costo"></div><div class="mh" id="m_costo_h"></div></div>
           <div class="metric"><div class="ml">Markup s/ costo</div><div class="mv" id="m_markup"></div><div class="mh">precio ÷ costo prod.+ML+ads</div></div>
           <div class="metric"><div class="ml">Precio de equilibrio</div><div class="mv" id="m_be"></div><div class="mh">margen neto = 0</div></div>
-          <div class="metric"><div class="ml">Ventas 30d</div><div class="mv" id="m_v30">&mdash;</div><div class="mh" id="m_v30_h">unidades/mes (Full)</div></div>
+          <div class="metric"><div class="ml">Ventas / mes</div><div class="mv" id="m_v30">&mdash;</div><div class="mh" id="m_v30_h">unidades/mes (Full)</div></div>
           <div class="metric"><div class="ml">Ganancia mensual est.</div><div class="mv" id="m_mes">&mdash;</div><div class="mh" id="m_mes_h">rent. final x ventas 30d</div></div>
           <div class="metric"><div class="ml">Tope de publicidad</div><div class="mv" id="m_topePub"></div><div class="mh">máx. ads con margen 0</div></div>
         </div>
@@ -342,14 +342,15 @@
     </div>
   </div>
   <div class="card" id="secVentas">
-    <h2>🛒 Ventas y stock por producto · ML FULL Chile <span class="sum pos" id="vtSum"></span></h2>
+    <h2>🛒 Ventas y stock por producto · ML Chile <span class="sum pos" id="vtSum"></span></h2>
+    <div class="psort" style="margin:2px 0 6px"><span class="lbl">Ventas</span><button type="button" class="tbtn bsel sel" data-b="30d">30 días</button><button type="button" class="tbtn bsel" data-b="7d">Ritmo 7d</button></div>
     <div class="chips" id="vtChips" style="margin-top:4px"></div>
     <div class="tblwrap">
-      <table class="tbl" id="vtTbl" style="font-size:12.5px"><thead><tr><th class="l">Producto</th><th>Vtas 30d</th><th>Aptas Full</th><th>En camino</th><th>Cobertura</th><th>Facturación / mes</th><th>Ganancia / mes</th><th>% ganancia</th></tr></thead><tbody></tbody><tfoot></tfoot></table>
+      <table class="tbl" id="vtTbl" style="font-size:12.5px"><thead><tr><th class="l">Producto</th><th>Canal</th><th>Vtas 30d</th><th>Vtas 7d</th><th>Tend.</th><th>Vtas / mes</th><th>Aptas Full</th><th>En camino</th><th>A enviar</th><th>Cobertura</th><th>Facturación / mes</th><th>Ganancia / mes</th><th>% ganancia</th></tr></thead><tbody></tbody><tfoot></tfoot></table>
     </div>
     <h2 style="margin-top:18px"><span>Detalle por SKU · <span id="vtSkuT" style="color:var(--gold);text-transform:none;letter-spacing:0"></span></span> <span class="sum" id="vtSkuS"></span></h2>
     <div class="tblwrap">
-      <table class="tbl" id="vtSku"><thead><tr><th class="l">SKU</th><th>Vtas 30d</th><th>Aptas</th><th>En camino</th><th>Cobertura</th><th class="l">Estado</th></tr></thead><tbody></tbody></table>
+      <table class="tbl" id="vtSku"><thead><tr><th class="l">SKU</th><th>Full</th><th>Vtas 30d</th><th>Vtas 7d</th><th>Aptas</th><th>En camino</th><th>A enviar</th><th>Cobertura</th><th class="l">Estado</th></tr></thead><tbody></tbody></table>
     </div>
     <div class="note" id="vtNote"></div>
   </div>
@@ -358,7 +359,7 @@
     <div class="ctog"><button type="button" class="tbtn sel" id="rkAbs">$ por unidad</button><button type="button" class="tbtn" id="rkPct">% del precio</button><button type="button" class="tbtn" id="rkMes">$ COGS al mes</button></div>
     <div class="chips" id="rkChips" style="margin-top:12px"></div>
     <div class="tblwrap">
-      <table class="tbl" id="rkTbl"><thead><tr><th>#</th><th class="l">Producto</th><th class="l">Composición</th><th>Joya nac.</th><th>Caja</th><th>Tarj.</th><th>Armado</th><th>COGS $</th><th>COGS USD</th><th>% precio</th><th>Vtas 30d</th><th>COGS / mes</th></tr></thead><tbody></tbody><tfoot></tfoot></table>
+      <table class="tbl" id="rkTbl"><thead><tr><th>#</th><th class="l">Producto</th><th class="l">Composición</th><th>Joya nac.</th><th>Caja</th><th>Tarj.</th><th>Armado</th><th>COGS $</th><th>COGS USD</th><th>% precio</th><th>Vtas / mes</th><th>COGS / mes</th></tr></thead><tbody></tbody><tfoot></tfoot></table>
     </div>
     <div class="legend"><span><i class="c-joya"></i>Joya nacionalizada</span><span><i class="c-caja"></i>Cajita / estuche</span><span><i class="c-tarj"></i>Tarjeta</span><span><i class="c-arm"></i>Armado ZENTRA</span></div>
     <div class="note">COGS = joya nacionalizada (+ flete) + cajita/estuche + tarjeta + armado ZENTRA, según hoja “rent ML” de CHILE - Finance 2026. % precio: <span class="pill g">&lt;25%</span> <span class="pill a">25–40%</span> <span class="pill r">&gt;40%</span>. <b style="color:var(--amber)">≈ est.</b> = costo estimado con un producto similar (no está en la planilla). Tocá una fila para cargar el producto.</div>
@@ -369,13 +370,13 @@
   </div>
   <div class="card">
     <h2>Comparativa de productos <span class="sum">rentabilidad final (con IVA recuperado)</span></h2>
-    <div class="ctog"><button type="button" class="tbtn sel" id="cmpPct">% margen</button><button type="button" class="tbtn" id="cmpAbs">$ por unidad</button><button type="button" class="tbtn" id="cmpMes">$ ganancia/mes</button></div>
+    <div class="ctog"><button type="button" class="tbtn" id="cmpPct">% margen</button><button type="button" class="tbtn" id="cmpAbs">$ por unidad</button><button type="button" class="tbtn sel" id="cmpMes">$ ganancia/mes</button></div>
     <div class="chartbox" id="cmpChart"></div>
   </div>
   <div class="foot">
-    Modelo basado en la hoja “rent ML” (CHILE - Finance 2026). IVA venta = 19/119 del precio; Tarifa ML = comisión % × precio (editable arriba, 20% por defecto = publicación con cuotas). Recupero de IVA = crédito fiscal: IVA comisión ML (19/119 de la tarifa) + IVA envío + IVA importación de la joya + IVA de insumos; todos editables.<br>
-    Precios de venta tomados de la tienda ML Chileteca el <span id="precAl"></span>. Ventas y stock: hoja data_FULL (solo publicaciones Full).<br>
-    v1 Chile · 22-oct-2026 · réplica de la Calculadora ML Argentina v4.
+    Modelo basado en la hoja “rent ML” (CHILE - Finance 2026). IVA venta = 19/119 del precio; Tarifa ML = comisión % × precio (editable arriba, 20% por defecto = publicación con cuotas; Pulsera Cruz usa 16% fijo, clásica). Recupero de IVA = crédito fiscal: IVA comisión ML (19/119 de la tarifa) + IVA envío + IVA importación de la joya + IVA de insumos; todos editables.<br>
+    Precios de venta tomados de la tienda ML Chileteca el <span id="precAl"></span>. Ventas y stock al 14-12-2026: data_FULL (stock + vtas 30d Full), data_7d (vtas 7d por SKU, todas) y COLECTA (a enviar). Costos: rent ML / Rent SHOPI (USD 1.030).<br>
+    v2 Chile · 16-dic-2026 · orden inicial por ganancia/mes, base 30d / ritmo 7d, Forever y Estuche Puls Nudo en Full, costos actualizados.
   </div>
 </div>
 
@@ -383,39 +384,32 @@
 /* ===== Calculadora ML CHILE · Chileteca ===== */
 const DATA={
   precios_al:"22-10-2026",
-  ventas_al:"22-10-2026",
-  fuente_ventas:"CHILE - Finance 2026 › data_FULL (reporte stock Full ML)",
-  /* ventas 30d y stock Full por SKU → producto */
-  skus:{
-    "2cora_full":[{sku:"COLLARCORAZONES-WHITE-08MV-NUDO",v30:4,aptas:5,camino:0},{sku:"COLLARCORAZONES-ROSA-EX06ES",v30:2,aptas:8,camino:0}],
-    "nudo_full":[{sku:"COLLARNUDO-ROSA-EX06ES",v30:3,aptas:7,camino:0},{sku:"COLLARNUDO-ROSA-EX06MV",v30:1,aptas:9,camino:0}],
-    "pulsnudo_full":[{sku:"PULSERANUDO-BRA-KNOT-AMIGA",v30:5,aptas:0,camino:0},{sku:"PULSERANUDO-BRA-KNOT-HERMANA",v30:1,aptas:2,camino:0}],
-    "cruz_full":[{sku:"PULSERACRUZ-BRA-CRUZ-BLANCO",v30:1,aptas:8,camino:0},{sku:"PULSERACRUZ-BRA-CRUZ-CELESTE",v30:0,aptas:10,camino:0}],
-    "anillo_full":[{sku:"2XANILLO-ESTUCHE-TARJETA-DE-PARA",v30:1,aptas:19,camino:0}]
-  }
+  ventas_al:"14-12-2026",
+  fuente_ventas:"CHILE - Finance 2026 › data_FULL (stock Full + vtas 30d) · data_7d (vtas 7d todas las publicaciones) · COLECTA (a enviar)",
+  /* por SKU: full=está en Full · v30=vtas 30d (solo Full) · v7=vtas 7d · aptas/camino=stock Full · env=a enviar (COLECTA) */
+  skus:{"2cora_full":[{"sku":"COLLARCORAZONES-WHITE-08MV-NUDO","full":1,"v30":52,"v7":16,"aptas":0,"camino":20,"env":20},{"sku":"COLLARCORAZONES-ROSA-EX06ES","full":1,"v30":41,"v7":19,"aptas":13,"camino":0,"env":20},{"sku":"COLLARCORAZONES-ROSA-EX06MV","full":0,"v30":null,"v7":15,"aptas":0,"camino":0,"env":20},{"sku":"COLLARCORAZONES-BLANCO-EX05ES","full":0,"v30":null,"v7":5,"aptas":0,"camino":0,"env":10}],"nudo_full":[{"sku":"COLLARNUDO-ROSA-EX06ES","full":1,"v30":31,"v7":13,"aptas":12,"camino":10,"env":10},{"sku":"COLLARNUDO-ROSA-EX06MV","full":1,"v30":27,"v7":9,"aptas":19,"camino":10,"env":0},{"sku":"COLLARNUDO-BLANCO-EX03AG","full":0,"v30":null,"v7":3,"aptas":0,"camino":0,"env":10},{"sku":"COLLARNUDO-WHITE-08MV-NUDO","full":0,"v30":null,"v7":0,"aptas":0,"camino":0,"env":0}],"forever_full":[{"sku":"COLLARFOREVER-DORADO-ROSA-EX06ES","full":1,"v30":28,"v7":24,"aptas":2,"camino":20,"env":20},{"sku":"COLLARFOREVER-DORADO-ROSA-EX06MV","full":1,"v30":10,"v7":8,"aptas":20,"camino":10,"env":0},{"sku":"COLLARFOREVER-DORADO-BLANCO-EX05ES","full":1,"v30":3,"v7":2,"aptas":7,"camino":10,"env":10},{"sku":"COLLARFOREVER-PLATEADO-ROSA-EX06ES","full":1,"v30":7,"v7":12,"aptas":3,"camino":10,"env":10},{"sku":"COLLARFOREVER-PLATEADO-ROSA-EX06MV","full":1,"v30":2,"v7":2,"aptas":13,"camino":0,"env":0},{"sku":"COLLARFOREVER-PLATEADO-BLANCO-EX05ES","full":0,"v30":null,"v7":4,"aptas":0,"camino":0,"env":0},{"sku":"COLLARFOREVER-PLATEADO-WHITE-08MV-NUDO","full":0,"v30":null,"v7":0,"aptas":0,"camino":0,"env":0}],"pulsnudo_full":[{"sku":"PULSERANUDO-BRA-KNOT-AMIGA","full":1,"v30":11,"v7":1,"aptas":29,"camino":0,"env":0},{"sku":"PULSERANUDO-BRA-KNOT-HERMANA","full":1,"v30":8,"v7":3,"aptas":7,"camino":10,"env":0}],"pulsnudo2_full":[{"sku":"2XPULSERANUDO-ESTUCHE-TARJETA-DE-PARA","full":1,"v30":13,"v7":6,"aptas":7,"camino":10,"env":0}],"cruz_full":[{"sku":"PULSERACRUZ-BRA-CRUZ-BLANCO","full":1,"v30":3,"v7":1,"aptas":14,"camino":0,"env":0},{"sku":"PULSERACRUZ-BRA-CRUZ-CELESTE","full":1,"v30":6,"v7":1,"aptas":13,"camino":0,"env":0}],"anillo_full":[{"sku":"2XANILLO-ESTUCHE-TARJETA-DE-PARA","full":1,"v30":38,"v7":24,"aptas":8,"camino":30,"env":0}],"olita_nf":[{"sku":"PULSERAOLAS-BRA-OLAS-AMIGA","full":0,"v30":null,"v7":5,"aptas":0,"camino":0,"env":10},{"sku":"PULSERAOLAS-BRA-OLAS-RECORDATORIO","full":0,"v30":null,"v7":1,"aptas":0,"camino":0,"env":0}],"leon_nf":[{"sku":"COLLARCORAZONES-LEON4-HP20","full":0,"v30":null,"v7":3,"aptas":0,"camino":0,"env":0},{"sku":"COLLARCORAZONES-VIK-HP18","full":0,"v30":null,"v7":2,"aptas":0,"camino":0,"env":0}],"mama_nf":[{"sku":"COLLARCORAZONES-PIX-HMAMAPAPA01","full":0,"v30":null,"v7":2,"aptas":0,"camino":0,"env":5},{"sku":"COLLARCORAZONES-ARB-HMP01","full":0,"v30":null,"v7":0,"aptas":0,"camino":0,"env":0}],"hija_nf":[{"sku":"COLLARCORAZONES-PIX-HM01","full":0,"v30":null,"v7":0,"aptas":0,"camino":0,"env":0},{"sku":"COLLARCORAZONES-FRI-HM01","full":0,"v30":null,"v7":0,"aptas":0,"camino":0,"env":0}],"hombre_nf":[{"sku":"COLLARCADENA-CAD-HOM-05","full":0,"v30":null,"v7":1,"aptas":0,"camino":0,"env":0}]}
 };
 /* Presets por publicación. joya = costo joya + nacionalización (+ flete) en CLP. est:true = costo estimado */
 const P={
-  "nudo_full":    {n:"COLLAR NUDO · Novia",          canal:"FULL",    mlc:"MLC1852593957", precio:28490, joya:5915, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "2cora_full":   {n:"COLLAR 2 CORAZONES · MDV",     canal:"FULL",    mlc:"MLC2238396257", precio:28490, joya:5283, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "pulsnudo_full":{n:"PULSERA NUDO · Hermana",       canal:"FULL",    mlc:"MLC1909591173", precio:17099, joya:727,  caja:1650, tarj:110, arm:1700, cf:0, env:3050, alm:0, pub:2300},
-  "cruz_full":    {n:"PULSERA CRUZ COMUNIÓN",        canal:"FULL",    mlc:"MLC1909735433", precio:17099, joya:875,  caja:1800, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300},
-  "anillo_full":  {n:"ANILLO JUNTAS + FRASCO",       canal:"FULL",    mlc:"MLC4018752600", precio:19790, joya:3882, caja:0,    tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "forever_nf":   {n:"COLLAR FOREVER · Esposa",      canal:"NO FULL", mlc:"MLC2306029979", precio:24990, joya:3386, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "olita_nf":     {n:"PULSERA OLITA · Recordatorio", canal:"NO FULL", mlc:"MLC4465618404", precio:20990, joya:4523, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
-  "pulsnudo2_nf": {n:"2x PULSERA NUDO + FRASCO",     canal:"NO FULL", mlc:"MLC2275658901", precio:18990, joya:1454, caja:1650, tarj:110, arm:1700, cf:0, env:3050, alm:0, pub:2300, est:true},
-  "hija_nf":      {n:"COLLAR HIJA plata 925",        canal:"NO FULL", mlc:"MLC2764152950", precio:28490, joya:5915, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
-  "leon_nf":      {n:"CADENA LEÓN Hija/Papá",        canal:"NO FULL", mlc:"MLC1777543087", precio:28490, joya:5915, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
-  "mama_nf":      {n:"COLLAR MAMÁ plata 925",        canal:"NO FULL", mlc:"MLC1479772629", precio:28490, joya:5915, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
-  "hombre_nf":    {n:"COLLAR ACERO HOMBRE",          canal:"NO FULL", mlc:"MLC2762514940", precio:19990, joya:1600, caja:500,  tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
-  "futbol_nf":    {n:"COLLAR ACERO FÚTBOL niño",     canal:"NO FULL", mlc:"MLC2762476256", precio:19990, joya:1600, caja:500,  tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true}
+  "nudo_full":     {n:"COLLAR NUDO · Novia",          canal:"FULL",    mlc:"MLC1852593957", precio:28490, joya:6210, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "2cora_full":    {n:"COLLAR 2 CORAZONES · MDV",     canal:"FULL",    mlc:"MLC2238396257", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "forever_full":  {n:"COLLAR FOREVER · Esposa",      canal:"FULL",    mlc:"MLC2306029979", precio:24990, joya:3556, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "anillo_full":   {n:"ANILLO JUNTAS + FRASCO",       canal:"FULL",    mlc:"MLC4018752600", precio:19790, joya:3882, caja:0,    tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "pulsnudo2_full":{n:"2x PULSERA NUDO + FRASCO",     canal:"FULL",    mlc:"MLC2275658901", precio:18990, joya:4041, caja:0,    tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300},
+  "pulsnudo_full": {n:"PULSERA NUDO · Hermana",       canal:"FULL",    mlc:"MLC1909591173", precio:17099, joya:880,  caja:1850, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300},
+  "cruz_full":     {n:"PULSERA CRUZ COMUNIÓN",        canal:"FULL",    mlc:"MLC1909735433", precio:17099, joya:875,  caja:1800, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300, fee:16},
+  "olita_nf":      {n:"PULSERA OLITA · Recordatorio", canal:"NO FULL", mlc:"MLC4465618404", precio:20990, joya:4656, caja:1800, tarj:110, arm:1850, cf:0, env:3050, alm:0, pub:2300},
+  "hija_nf":       {n:"COLLAR HIJA plata 925",        canal:"NO FULL", mlc:"MLC2764152950", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
+  "leon_nf":       {n:"CADENA LEÓN Hija/Papá",        canal:"NO FULL", mlc:"MLC1777543087", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
+  "mama_nf":       {n:"COLLAR MAMÁ plata 925",        canal:"NO FULL", mlc:"MLC1479772629", precio:28490, joya:5889, caja:1700, tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
+  "hombre_nf":     {n:"COLLAR ACERO HOMBRE",          canal:"NO FULL", mlc:"MLC2762514940", precio:19990, joya:1600, caja:500,  tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true},
+  "futbol_nf":     {n:"COLLAR ACERO FÚTBOL niño",     canal:"NO FULL", mlc:"MLC2762476256", precio:19990, joya:1600, caja:500,  tarj:110, arm:1800, cf:0, env:3050, alm:0, pub:2300, est:true}
 };
-const JOYA={"nudo_full":"Nudo","2cora_full":"2 corazones","pulsnudo_full":"Puls Nudo","cruz_full":"Pulsera Cruz","anillo_full":"Estuche Anillo","forever_nf":"Forever","olita_nf":"Olita","pulsnudo2_nf":"Puls Nudo ×2 (≈ est.)","hija_nf":"≈ est. costo Nudo","leon_nf":"≈ est. costo Nudo","mama_nf":"≈ est. costo Nudo","hombre_nf":"≈ est. collar inox","futbol_nf":"≈ est. collar inox"};
-const ICONS={"nudo_full":"🪢","2cora_full":"💞","pulsnudo_full":"📿","cruz_full":"✝️","anillo_full":"💍","forever_nf":"💝","olita_nf":"🌊","pulsnudo2_nf":"📿","hija_nf":"💗","leon_nf":"🦁","mama_nf":"🌷","hombre_nf":"⛓️","futbol_nf":"⚽"};
+const JOYA={"nudo_full":"Nudo","2cora_full":"2 corazones","pulsnudo_full":"Puls Nudo","cruz_full":"Pulsera Cruz","anillo_full":"Estuche Anillo","forever_full":"Forever","olita_nf":"Olita","pulsnudo2_full":"Estuche Puls Nudo ×2","hija_nf":"≈ est. costo 2 corazones (SKU COLLARCORAZONES)","leon_nf":"≈ est. costo 2 corazones (SKU COLLARCORAZONES)","mama_nf":"≈ est. costo 2 corazones (SKU COLLARCORAZONES)","hombre_nf":"≈ est. collar inox","futbol_nf":"≈ est. collar inox"};
+const ICONS={"nudo_full":"🪢","2cora_full":"💞","pulsnudo_full":"📿","cruz_full":"✝️","anillo_full":"💍","forever_full":"💝","olita_nf":"🌊","pulsnudo2_full":"📿","hija_nf":"💗","leon_nf":"🦁","mama_nf":"🌷","hombre_nf":"⛓️","futbol_nf":"⚽"};
 /* IVA crédito fiscal por defecto (19%) */
 Object.keys(P).forEach(function(k){const d=P[k];
   d.ivaJoya=Math.round(d.joya*0.19); d.ivaCaja=Math.round((d.caja+d.tarj+d.arm)*0.19); d.ivaEnv=Math.round(d.env*19/119);
-  d.v30=(DATA.skus[k]||[]).reduce(function(s,x){return s+x.v30;},0);
   d.aptas=(DATA.skus[k]||[]).reduce(function(s,x){return s+x.aptas;},0);
   d.camino=(DATA.skus[k]||[]).reduce(function(s,x){return s+x.camino;},0);
 });
@@ -432,11 +426,22 @@ const ud=n=>(n<0?"−":"")+"US$ "+(Math.abs(n)/USD()).toLocaleString("es-CL",{mi
 const both=n=>fmt(n)+' <span class="ud">'+ud(n)+'</span>';
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const NM=k=>(ICONS[k]||"🔹")+" "+P[k].n+(P[k].canal==="NO FULL"?" · NF":"");
-const V30=k=>P[k].v30||0;
+/* ventas/mes según base: "30d" = vtas 30d reales en Full (No Full: 7d×30/7) · "7d" = ritmo últimos 7 días ×30/7 */
+let BASE="30d";
+const R7=30/7;
+const skuMes=x=>BASE==="7d"||x.v30===null?x.v7*R7:x.v30;
+const V30=k=>Math.round((DATA.skus[k]||[]).reduce(function(s,x){return s+skuMes(x);},0));
+const V30r=k=>(DATA.skus[k]||[]).reduce(function(s,x){return s+(x.v30||0);},0);
+const V7=k=>(DATA.skus[k]||[]).reduce(function(s,x){return s+x.v7;},0);
+const ENV=k=>(DATA.skus[k]||[]).reduce(function(s,x){return s+x.env;},0);
+const proxy=k=>BASE==="7d"||(DATA.skus[k]||[]).some(function(x){return x.v30===null&&x.v7>0;});
+/* tasa diaria conservadora para cobertura: la mayor entre 30d y 7d */
+const dRate=(v30,v7)=>Math.max((v30||0)/30,(v7||0)/7);
+const BASELBL=()=>BASE==="7d"?"ritmo 7d ×30/7":"vtas 30d";
 
 /* motor de cálculo único */
 function evalD(d){
-  const precio=d.precio, fee=FEE();
+  const precio=d.precio, fee=(d.fee!=null?d.fee/100:FEE());
   const ivaV=precio*IVAF, tar=precio*fee, ivaMl=tar*IVAF;
   const dpi=precio-ivaV;
   const cogs=d.joya+d.caja+d.tarj+d.arm;
@@ -447,7 +452,7 @@ function evalD(d){
   const be=factor>0?(cogs+d.cf+d.env+d.alm+d.pub)/factor:0;
   return {precio:precio,ivaV:ivaV,tar:tar,ivaMl:ivaMl,dpi:dpi,cogs:cogs,ml:ml,pub:d.pub,imp:ivaV,rent:rent,recup:recup,rentIva:rent+recup,be:be,pct:precio?(rent+recup)/precio*100:0};
 }
-function formD(){const d={precio:v("precio")}; FIELDS.forEach(function(f){d[f]=v(f);}); return d;}
+function formD(){const d={precio:v("precio"),fee:P[SELECTED].fee}; FIELDS.forEach(function(f){d[f]=v(f);}); return d;}
 const prodVals=k=>Object.assign({k:k,n:P[k].n,canal:P[k].canal},evalD(P[k]));
 
 const sel=$("prod");
@@ -457,7 +462,7 @@ document.querySelectorAll(".row").forEach(function(row){
   if(!inp||row.querySelector(".ud"))return;
   const s=document.createElement("span");s.className="ud";row.appendChild(s);
 });
-let SELECTED="nudo_full";
+let SELECTED="2cora_full";
 function load(k){
   SELECTED=k; const d=P[k];
   $("precio").value=d.precio;
@@ -469,7 +474,7 @@ function load(k){
 }
 function calc(){
   const c=evalD(formD()), precio=c.precio;
-  $("feeLbl").textContent=pctS(FEE()); $("feeHdr").textContent=pctS(FEE());
+  const fe=P[SELECTED].fee!=null?P[SELECTED].fee/100:FEE(); $("feeLbl").textContent=pctS(fe)+(P[SELECTED].fee!=null?" (propia)":""); $("feeHdr").textContent=pctS(fe);
   $("r_iva").textContent=fmt(c.ivaV); $("r_dpi").textContent=fmt(c.dpi); $("r_tar").textContent=fmt(c.tar); $("r_ivaMl").textContent=fmt(c.ivaMl);
   $("p_iva").textContent=pct(c.ivaV,precio); $("p_dpi").textContent=pct(c.dpi,precio); $("p_tar").textContent=pct(c.tar,precio);
   ["joya","caja","tarj","arm","cf","env","alm","pub"].forEach(function(f){$("p_"+f).textContent=pct(v(f),precio);});
@@ -506,15 +511,15 @@ function calc(){
   segs.forEach(function(sg){if(sg[1]<=0)return;const w=sg[1]/tot*100;const d=document.createElement("div");d.className=sg[0];d.style.width=w+"%";d.title=fmt(sg[1]);if(w>=7)d.textContent=Math.round(w)+"%";bar.appendChild(d);});
   // mensual
   const n=V30(SELECTED);
-  $("m_v30").textContent=n?n+" u.":(P[SELECTED].canal==="FULL"?"0 u.":"sin dato");
-  $("m_v30_h").textContent=P[SELECTED].canal==="FULL"?"aptas Full: "+P[SELECTED].aptas:"no Full: sin ventas por publicación";
+  $("m_v30").textContent=n?n+" u.":"0 u.";
+  $("m_v30_h").textContent=BASELBL()+(proxy(SELECTED)?" (incluye 7d proyectado)":"")+" · 7d: "+V7(SELECTED)+" u."+(P[SELECTED].canal==="FULL"?" · aptas Full: "+P[SELECTED].aptas:"");
   const mm=$("m_mes"); mm.textContent=n?fmt(c.rentIva*n):"—"; mm.style.color=n?(c.rentIva>=0?"var(--green)":"var(--red)"):"";
-  $("m_mes_h").textContent=n?"rent. final "+fmt(c.rentIva)+" × "+n+" ventas":"sin ventas cargadas";
+  $("m_mes_h").textContent=n?"rent. final "+fmt(c.rentIva)+" × "+n+" u./mes":"sin ventas en el período";
   renderWaterfall(c);
 }
 
 /* ---------- Selector rankeado ---------- */
-let PG_S="pct", PG_F="all";
+let PG_S="gan", PG_F="all";
 const LBL={gan:"ganancia / mes",pct:"% margen final",ven:"ventas / mes",uni:"ganancia por unidad",pre:"precio"};
 function renderProdGrid(){
   const g=$("prodGrid");
@@ -530,7 +535,7 @@ function renderProdGrid(){
     c.className="pcard"+(i<=3&&!dim?" top"+i:"")+(SELECTED===r.k?" sel":"")+(dim?" dim":"");
     const mcl=r.pct<0?"r":(r.pct<10?"a":"g"), gc=r.uni<0?"var(--red)":"var(--green)";
     c.title="Cargar "+r.d.n;
-    c.innerHTML="<div class=\"ph\"><span class=\"rkb\">#"+i+"</span><span class=\"ic\">"+(ICONS[r.k]||"🔹")+"</span><div><div class=\"pn\">"+esc(r.d.n)+"</div><div class=\"pm\">"+(r.d.canal==="FULL"?"<span class=\"f\">⚡ FULL</span>":"NO FULL")+(r.d.est?" · <span style=\"color:var(--amber)\">≈ costo est.</span>":"")+(r.n?" · "+r.n+" u./30d":"")+"</div></div></div>"
+    c.innerHTML="<div class=\"ph\"><span class=\"rkb\">#"+i+"</span><span class=\"ic\">"+(ICONS[r.k]||"🔹")+"</span><div><div class=\"pn\">"+esc(r.d.n)+"</div><div class=\"pm\">"+(r.d.canal==="FULL"?"<span class=\"f\">⚡ FULL</span>":"NO FULL")+(r.d.est?" · <span style=\"color:var(--amber)\">≈ costo est.</span>":"")+(r.n?" · "+r.n+" u./mes":"")+(trendTag(r.k))+"</div></div></div>"
       +"<div class=\"pr\"><span class=\"price\">"+fmt(r.d.precio)+"<small>"+ud(r.d.precio)+"</small></span><span class=\"pill "+mcl+"\" title=\"margen final (con recupero de IVA)\">"+r.pct.toFixed(1).replace(".",",")+"%</span></div>"
       +"<div class=\"kp\"><div><b style=\"color:#f59e0b\">"+fmt(r.pv.cogs)+"</b><span>COGS</span></div><div><b style=\"color:var(--tn)\">"+fmt(r.pv.ml)+"</b><span>Costo ML</span></div><div><b style=\"color:"+gc+"\">"+fmt(r.uni)+"</b><span>Gan. / u</span></div></div>"
       +"<div class=\"gb\"><i style=\"width:"+(Math.max(r[PG_S],0)/maxS*100).toFixed(1)+"%;background:"+(i<=3?"linear-gradient(90deg,#c79a3a,#f6d77a)":"var(--green)")+"\"></i></div>";
@@ -540,46 +545,58 @@ function renderProdGrid(){
   const cur=sel.value, opts={}; Array.prototype.slice.call(sel.options).forEach(function(o){opts[o.value]=o;});
   rows.forEach(function(r){const o=opts[r.k]; if(o){o.textContent="#"+rank[r.k]+" · "+r.d.n+(r.d.canal==="NO FULL"?" · No Full":" · Full"); sel.appendChild(o);}});
   sel.value=cur;
-  $("pgSum").textContent="ranking por "+LBL[PG_S]+" · US$ a "+USD().toLocaleString("es-CL");
+  $("pgSum").textContent="ranking por "+LBL[PG_S]+(PG_S==="gan"||PG_S==="ven"?" ("+BASELBL()+")":"")+" · US$ a "+USD().toLocaleString("es-CL");
 }
 function pick(k){if(!P[k])return; sel.value=k; load(k); window.scrollTo({top:0,behavior:"smooth"});}
 
 /* ---------- Ventas y stock ---------- */
-function cobTxt(st,vm){
-  if(!vm) return st?"<span style=\"color:var(--muted)\">sin ventas</span>":"—";
+function trendPct(k){const a=V30r(k); if(!a) return null; return (V7(k)*R7)/a-1;}
+function trendTag(k){const t=trendPct(k); if(t===null) return ""; if(Math.abs(t)<0.1) return " · <span style=\"color:var(--muted)\">→</span>";
+  return " · <span style=\"color:"+(t>0?"var(--green)":"var(--red)")+"\" title=\"ritmo 7d vs 30d\">"+(t>0?"▲":"▼")+Math.round(Math.abs(t)*100)+"%</span>";}
+function cobTxt(st,rate){
+  if(!rate) return st?"<span style=\"color:var(--muted)\">sin ventas</span>":"—";
   if(!st) return "<span class=\"pill r\">sin stock</span>";
-  const d=st/(vm/30), cl=d<14?"r":(d<30?"a":"g");
+  const d=st/rate, cl=d<14?"r":(d<30?"a":"g");
   return "<span class=\"pill "+cl+"\">"+(d>=365?"+1 año":Math.round(d)+" días")+"</span>";
 }
 const chip=function(l,vv,hh,col){return "<div class=\"chipk\"><div class=\"ml\">"+l+"</div><div class=\"mv\""+(col?" style=\"color:"+col+"\"":"")+">"+vv+"</div><div class=\"mh\">"+hh+"</div></div>";};
 function renderVentas(){
-  const rows=Object.keys(P).filter(function(k){return P[k].canal==="FULL";}).map(function(k){const pv=prodVals(k), n=V30(k);
-    return {k:k,pv:pv,n:n,ap:P[k].aptas,ca:P[k].camino,fact:pv.precio*n,gan:pv.rentIva*n};}).sort(function(a,b){return b.gan-a.gan;});
-  const tot=rows.reduce(function(s,r){s.n+=r.n;s.ap+=r.ap;s.ca+=r.ca;s.fact+=r.fact;s.gan+=r.gan;return s;},{n:0,ap:0,ca:0,fact:0,gan:0});
+  const rows=Object.keys(P).filter(function(k){return P[k].canal==="FULL"||V7(k)>0;}).map(function(k){const pv=prodVals(k), n=V30(k);
+    return {k:k,pv:pv,n:n,v30:V30r(k),v7:V7(k),ap:P[k].aptas,ca:P[k].camino,en:ENV(k),full:P[k].canal==="FULL",fact:pv.precio*n,gan:pv.rentIva*n};}).sort(function(a,b){return b.gan-a.gan;});
+  const tot=rows.reduce(function(s,r){s.n+=r.n;s.v30+=r.v30;s.v7+=r.v7;s.ap+=r.ap;s.ca+=r.ca;s.en+=r.en;s.fact+=r.fact;s.gan+=r.gan;if(r.full){s.fn+=r.n;s.fg+=r.gan;}return s;},{n:0,v30:0,v7:0,ap:0,ca:0,en:0,fact:0,gan:0,fn:0,fg:0});
   const ganPos=rows.reduce(function(s,r){return s+Math.max(r.gan,0);},0)||1;
+  const tr=function(r){const t=trendPct(r.k); return t===null?"<span style=\"color:var(--muted)\">—</span>":"<span style=\"color:"+(t>0.1?"var(--green)":t<-0.1?"var(--red)":"var(--muted)")+"\">"+(t>0?"+":"")+Math.round(t*100)+"%</span>";};
   let h="";
   rows.forEach(function(r){const share=r.gan>0?r.gan/ganPos:0;
-    h+="<tr class=\"click"+(r.k===SELECTED?" cur":"")+"\" data-k=\""+r.k+"\"><td class=\"l\">"+esc(NM(r.k))+"</td><td><b>"+(r.n||"—")+"</b></td><td><b>"+(r.ap||"—")+"</b></td><td>"+(r.ca||"—")+"</td><td>"+cobTxt(r.ap,r.n)+"</td>"
+    h+="<tr class=\"click"+(r.k===SELECTED?" cur":"")+"\" data-k=\""+r.k+"\"><td class=\"l\">"+esc(NM(r.k))+"</td><td>"+(r.full?"<span class=\"pill g\">Full</span>":"<span class=\"pill a\">No Full</span>")+"</td><td>"+(r.full?(r.v30||"—"):"<span style=\"color:var(--muted)\">n/d</span>")+"</td><td><b>"+(r.v7||"—")+"</b></td><td>"+tr(r)+"</td><td><b>"+(r.n||"—")+"</b>"+(proxy(r.k)?"<span class=\"u\">*</span>":"")+"</td>"
+      +"<td>"+(r.full?(r.ap||"—"):"—")+"</td><td>"+(r.full?(r.ca||"—"):"—")+"</td><td>"+(r.en?"<b style=\"color:var(--gold)\">"+r.en+"</b>":"—")+"</td><td>"+(r.full?cobTxt(r.ap,dRate(r.v30,r.v7)):"—")+"</td>"
       +"<td>"+(r.n?fmt(r.fact):"—")+"</td><td>"+(r.n?"<b class=\""+(r.gan<0?"dn":"")+"\">"+fmt(r.gan)+"</b> <span class=\"u\">"+ud(r.gan)+"</span>":"—")+"</td><td>"+(share?(share*100).toFixed(1).replace(".",",")+"%":"—")+"</td></tr>";});
   $("vtTbl").querySelector("tbody").innerHTML=h;
-  $("vtTbl").querySelector("tfoot").innerHTML="<tr><td class=\"l\">Total Full</td><td>"+tot.n+"</td><td>"+tot.ap+"</td><td>"+tot.ca+"</td><td>"+cobTxt(tot.ap,tot.n)+"</td><td>"+fmt(tot.fact)+"</td><td>"+fmt(tot.gan)+" <span class=\"u\">"+ud(tot.gan)+"</span></td><td>100%</td></tr>";
+  $("vtTbl").querySelector("tfoot").innerHTML="<tr><td class=\"l\">Total</td><td></td><td>"+tot.v30+"</td><td>"+tot.v7+"</td><td></td><td>"+tot.n+"</td><td>"+tot.ap+"</td><td>"+tot.ca+"</td><td>"+tot.en+"</td><td></td><td>"+fmt(tot.fact)+"</td><td>"+fmt(tot.gan)+" <span class=\"u\">"+ud(tot.gan)+"</span></td><td>100%</td></tr>";
   $("vtTbl").querySelectorAll("tbody tr.click").forEach(function(tr){tr.addEventListener("click",function(){pick(tr.dataset.k);});});
-  const star=rows[0], sinStk=rows.filter(function(r){return r.n>0&&r.ap===0;}), crit=rows.filter(function(r){return r.n>0&&r.ap>0&&r.ap/(r.n/30)<14;});
-  const skuSin=[]; Object.keys(DATA.skus).forEach(function(k){DATA.skus[k].forEach(function(x){if(!x.aptas&&x.v30)skuSin.push(x.sku);});});
-  $("vtChips").innerHTML=chip("Unidades Full / mes",tot.n+" u.","ventas 30d de publicaciones Full")
-    +chip("Facturación Full / mes",fmt(tot.fact)+" <span style=\"color:var(--tn);font-size:14px\">"+ud(tot.fact)+"</span>","precio actual × ventas 30d")
-    +chip("Ganancia Full / mes (c/ IVA)",fmt(tot.gan)+" <span style=\"color:var(--tn);font-size:14px\">"+ud(tot.gan)+"</span>","margen "+(tot.fact?(tot.gan/tot.fact*100).toFixed(1).replace(".",","):"0")+"% sobre facturación",tot.gan>=0?"var(--green)":"var(--red)")
+  const star=rows[0];
+  const skuSin=[], skuCrit=[];
+  Object.keys(DATA.skus).forEach(function(k){DATA.skus[k].forEach(function(x){if(!x.full)return; const rt=dRate(x.v30,x.v7); if(!rt)return;
+    if(!x.aptas) skuSin.push(x.sku+(x.camino?" ("+x.camino+" en camino)":"")); else if(x.aptas/rt<14) skuCrit.push(x.sku+" ("+Math.round(x.aptas/rt)+" d)");});});
+  $("vtChips").innerHTML=chip("Unidades / mes",tot.n+" u.",BASELBL()+" · 7d: "+tot.v7+" u. · Full "+tot.fn+" u.")
+    +chip("Facturación / mes",fmt(tot.fact)+" <span style=\"color:var(--tn);font-size:14px\">"+ud(tot.fact)+"</span>","precio actual × ventas/mes")
+    +chip("Ganancia / mes (c/ IVA)",fmt(tot.gan)+" <span style=\"color:var(--tn);font-size:14px\">"+ud(tot.gan)+"</span>","margen "+(tot.fact?(tot.gan/tot.fact*100).toFixed(1).replace(".",","):"0")+"% · Full "+fmt(tot.fg),tot.gan>=0?"var(--green)":"var(--red)")
     +chip("Producto estrella",esc(NM(star.k)),fmt(star.gan)+" / mes · "+(star.gan/ganPos*100).toFixed(0)+"% de la ganancia","var(--gold)")
-    +chip("Alertas de stock Full",(sinStk.length+crit.length+skuSin.length)?(skuSin.length+" SKU sin stock · "+crit.length+" &lt;14 días"):"OK",(skuSin.concat(crit.map(function(r){return P[r.k].n;})).map(esc).join(", ")||"todo con más de 2 semanas"),(skuSin.length+crit.length)?"var(--red)":"var(--green)");
+    +chip("Alertas stock Full (SKU)",(skuSin.length+skuCrit.length)?(skuSin.length+" sin stock · "+skuCrit.length+" &lt;14 días"):"OK",(skuSin.concat(skuCrit).map(esc).join(" · ")||"todo con más de 2 semanas"),(skuSin.length+skuCrit.length)?"var(--red)":"var(--green)");
   $("vtSum").textContent=fmt(tot.gan)+" / mes";
-  const k=SELECTED, list=DATA.skus[k]||[];
+  const k=SELECTED, list=(DATA.skus[k]||[]).slice().sort(function(a,b){return (b.v7-a.v7)||((b.v30||0)-(a.v30||0));});
   $("vtSkuT").textContent=NM(k);
-  let s=""; list.forEach(function(x){
-    const est=x.aptas===0&&x.camino>0?"<span class=\"pill a\">en camino</span>":(x.aptas===0&&x.v30>0?"<span class=\"pill r\">reponer</span>":"<span class=\"pill g\">ok</span>");
-    s+="<tr><td class=\"l\">"+esc(x.sku)+"</td><td><b>"+(x.v30||"—")+"</b></td><td><b>"+(x.aptas||"—")+"</b></td><td>"+(x.camino||"—")+"</td><td>"+cobTxt(x.aptas,x.v30)+"</td><td class=\"l\">"+est+"</td></tr>";});
-  $("vtSku").querySelector("tbody").innerHTML=s||"<tr><td class=\"l\" colspan=\"6\" style=\"color:var(--muted)\">Publicación no Full: no hay SKUs en el reporte de stock Full.</td></tr>";
+  let s=""; list.forEach(function(x){const rt=dRate(x.v30,x.v7), cov=x.aptas&&rt?x.aptas/rt:null;
+    let est;
+    if(!x.full) est=x.env?"<span class=\"pill a\">a enviar Full</span>":"<span style=\"color:var(--muted)\">no Full</span>";
+    else if(!x.aptas&&x.camino) est="<span class=\"pill a\">sin stock · en camino</span>";
+    else if(!x.aptas&&rt) est="<span class=\"pill r\">reponer</span>";
+    else if(cov!==null&&cov<14) est="<span class=\"pill r\">"+(x.env?"enviar ya":"reponer")+"</span>";
+    else est="<span class=\"pill g\">ok</span>";
+    s+="<tr><td class=\"l\">"+esc(x.sku)+"</td><td>"+(x.full?"⚡":"—")+"</td><td>"+(x.v30===null?"<span style=\"color:var(--muted)\">n/d</span>":(x.v30||"—"))+"</td><td><b>"+(x.v7||"—")+"</b></td><td><b>"+(x.full?(x.aptas||"—"):"—")+"</b></td><td>"+(x.camino||"—")+"</td><td>"+(x.env?"<b style=\"color:var(--gold)\">"+x.env+"</b>":"—")+"</td><td>"+(x.full?cobTxt(x.aptas,rt):"—")+"</td><td class=\"l\">"+est+"</td></tr>";});
+  $("vtSku").querySelector("tbody").innerHTML=s||"<tr><td class=\"l\" colspan=\"9\" style=\"color:var(--muted)\">Sin SKUs con ventas para esta publicación.</td></tr>";
   $("vtSkuS").textContent=list.length?list.length+" SKU"+(list.length>1?"s":""):"";
-  $("vtNote").innerHTML="Fuente: "+esc(DATA.fuente_ventas)+", al "+DATA.ventas_al+". Solo cubre las 5 publicaciones Full; las No Full no traen ventas por publicación (ver total ML en el Dashboard CHILE). Cobertura = aptas ÷ venta diaria (<span class=\"pill r\">&lt;14 d</span> <span class=\"pill a\">14–30 d</span> <span class=\"pill g\">&gt;30 d</span>). Tocá un producto para ver sus SKUs.";
+  $("vtNote").innerHTML="Fuente: "+esc(DATA.fuente_ventas)+", al "+DATA.ventas_al+". <b>Vtas/mes</b> = "+(BASE==="7d"?"ritmo de los últimos 7 días ×30/7 para todos los SKU":"vtas 30d reales en Full; SKU sin 30d (No Full) se proyectan con 7d ×30/7 <span class=\"u\">*</span>")+". <b>Tend.</b> = ritmo 7d vs 30d. Cobertura = aptas ÷ venta diaria más alta entre 30d y 7d (<span class=\"pill r\">&lt;14 d</span> <span class=\"pill a\">14–30 d</span> <span class=\"pill g\">&gt;30 d</span>). <b>A enviar</b> = columna de la hoja COLECTA. Mapeo SKU → publicación por prefijo (COLLARCORAZONES, COLLARNUDO, COLLARFOREVER…); HM/HP/LEON = supuesto. Tocá un producto para ver sus SKUs.";
 }
 
 /* ---------- Ranking COGS ---------- */
@@ -602,13 +619,13 @@ function renderRank(){
       +"<td><span class=\"pill "+cl+"\">"+pctS(r.pct)+"</span></td><td>"+(r.n||"—")+"</td><td>"+(r.n?fmt(r.mes):"—")+"</td></tr>";});
   $("rkTbl").querySelector("tbody").innerHTML=h;
   const avg=tN?tM/tN:0;
-  $("rkTbl").querySelector("tfoot").innerHTML="<tr><td></td><td class=\"l\">Total mensual Full (ventas 30d)</td><td></td><td></td><td></td><td></td><td></td><td>"+(tN?fmt(avg):"—")+"</td><td class=\"u\">"+(tN?ud(avg):"")+"</td><td>"+(tV?pctS(tM/tV):"—")+"</td><td>"+tN+"</td><td>"+fmt(tM)+"</td></tr>";
+  $("rkTbl").querySelector("tfoot").innerHTML="<tr><td></td><td class=\"l\">Total mensual ("+BASELBL()+")</td><td></td><td></td><td></td><td></td><td></td><td>"+(tN?fmt(avg):"—")+"</td><td class=\"u\">"+(tN?ud(avg):"")+"</td><td>"+(tV?pctS(tM/tV):"—")+"</td><td>"+tN+"</td><td>"+fmt(tM)+"</td></tr>";
   const byC=rows.slice().sort(function(a,b){return b.cogs-a.cogs;}), byP=rows.slice().sort(function(a,b){return b.pct-a.pct;}), lowP=rows.slice().sort(function(a,b){return a.pct-b.pct;});
   $("rkChips").innerHTML=chip("COGS más alto",fmt(byC[0].cogs)+" <span style=\"color:var(--tn);font-size:14px\">"+ud(byC[0].cogs)+"</span>",esc(NM(byC[0].k)),"var(--gold)")
-    +chip("COGS promedio ponderado",tN?fmt(avg):"—",tN?"por venta Full, mix 30d · "+pctS(tM/tV)+" del precio":"sin ventas")
+    +chip("COGS promedio ponderado",tN?fmt(avg):"—",tN?"por venta, mix "+BASELBL()+" · "+pctS(tM/tV)+" del precio":"sin ventas")
     +chip("Mayor peso sobre el precio",pctS(byP[0].pct),esc(NM(byP[0].k)),"var(--red)")
     +chip("Más liviano sobre el precio",pctS(lowP[0].pct),esc(NM(lowP[0].k)),"var(--green)");
-  $("rkSum").textContent=tN?"COGS mes Full "+fmt(tM)+" · "+ud(tM):rows.length+" productos";
+  $("rkSum").textContent=tN?"COGS mes "+fmt(tM)+" · "+ud(tM):rows.length+" productos";
   $("rkTbl").querySelectorAll("tbody tr.click").forEach(function(tr){tr.addEventListener("click",function(){pick(tr.dataset.k);});});
 }
 
@@ -632,7 +649,7 @@ function renderWaterfall(c){
   el.innerHTML="<svg viewBox=\"0 0 "+W+" "+H+"\" xmlns=\"http://www.w3.org/2000/svg\">"+out+"</svg>";
   $("wfSum").innerHTML="quedan <b>"+fmt(c.rentIva)+"</b> <b style=\"color:var(--gold)\">("+ud(c.rentIva)+")</b> de "+fmt(c.precio)+" ("+(c.precio?(c.rentIva/c.precio*100).toFixed(1).replace(".",","):0)+"%)";
 }
-let CMP_MODE="pct";
+let CMP_MODE="mes";
 function renderCompare(){
   const val=function(d){return CMP_MODE==="pct"?d.pct:CMP_MODE==="mes"?d.rentIva*V30(d.k):d.rentIva;};
   const data=Object.keys(P).map(prodVals).sort(function(a,b){return val(b)-val(a);});
@@ -644,7 +661,7 @@ function renderCompare(){
     const col=d.pct<0?"var(--red)":(d.pct<10?"var(--amber)":"var(--green)"), cur=d.k===SELECTED;
     out+="<text x=\""+(labW-8)+"\" y=\""+(y+rowH/2+4)+"\" text-anchor=\"end\" font-size=\"11\" fill=\""+(cur?"var(--gold)":"var(--ink2)")+"\""+(cur?" font-weight=\"bold\"":"")+">"+esc(NM(d.k))+(P[d.k].est?" ≈":"")+"</text>";
     out+="<rect x=\""+labW+"\" y=\""+(y+5)+"\" width=\""+w.toFixed(1)+"\" height=\""+(rowH-10)+"\" rx=\"4\" fill=\""+col+"\" opacity=\""+(cur?"1":"0.8")+"\"/>";
-    out+="<text x=\""+(labW+w+8)+"\" y=\""+(y+rowH/2+4)+"\" font-size=\"11\" fill=\"var(--ink2)\">"+(CMP_MODE==="pct"?vv.toFixed(1).replace(".",",")+"%":CMP_MODE==="mes"?(V30(d.k)?fmt(vv)+" · x"+V30(d.k):"sin ventas Full"):fmt(vv)+" · "+ud(vv))+"</text>";
+    out+="<text x=\""+(labW+w+8)+"\" y=\""+(y+rowH/2+4)+"\" font-size=\"11\" fill=\"var(--ink2)\">"+(CMP_MODE==="pct"?vv.toFixed(1).replace(".",",")+"%":CMP_MODE==="mes"?(V30(d.k)?fmt(vv)+" · x"+V30(d.k):"sin ventas"):fmt(vv)+" · "+ud(vv))+"</text>";
   });
   $("cmpChart").innerHTML="<svg viewBox=\"0 0 "+W+" "+H+"\" xmlns=\"http://www.w3.org/2000/svg\">"+out+"</svg>";
 }
@@ -659,6 +676,7 @@ document.querySelectorAll(".psort [data-s]").forEach(function(b){b.addEventListe
 document.querySelectorAll(".psort [data-f]").forEach(function(b){b.addEventListener("click",function(){PG_F=b.dataset.f;document.querySelectorAll(".psort [data-f]").forEach(function(x){x.classList.toggle("sel",x===b);});renderProdGrid();});});
 (function(){const bm={abs:$("rkAbs"),pct:$("rkPct"),mes:$("rkMes")};Object.keys(bm).forEach(function(m){bm[m].addEventListener("click",function(){RK_MODE=m;Object.keys(bm).forEach(function(x){bm[x].classList.toggle("sel",x===m);});renderRank();});});})();
 (function(){const bm={pct:$("cmpPct"),abs:$("cmpAbs"),mes:$("cmpMes")};Object.keys(bm).forEach(function(m){bm[m].addEventListener("click",function(){CMP_MODE=m;Object.keys(bm).forEach(function(x){bm[x].classList.toggle("sel",x===m);});renderCompare();});});})();
+document.querySelectorAll("[data-b]").forEach(function(b){b.addEventListener("click",function(){BASE=b.dataset.b;document.querySelectorAll("[data-b]").forEach(function(x){x.classList.toggle("sel",x.dataset.b===BASE);});renderAll();});});
 $("precAl").textContent=DATA.precios_al;
 load(SELECTED);
 
