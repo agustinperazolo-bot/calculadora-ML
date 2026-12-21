@@ -1,65 +1,65 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "fuente": "Google Sheet 'ARG - PEDIDOS y STOCK', hoja 'COLECTA - ML FULL' (Vtas ult 30 dias / Vtas ult 7 dias / En Stock / En camino) por SKU, agrupado por joya",
- "periodo_30d": "reporte general de stock Full de ML, actualizado el 20 de diciembre a las 12:08 hs. (ventas ult. 30 dias, aptas y en camino por SKU)",
- "periodo_7d": "reporte rendimiento ML 13/12–20/12/2026 (8 dias, recalculado del reporte)",
+ "periodo_30d": "reporte general de stock Full de ML, actualizado el 21 de diciembre a las 08:39 hs. (ventas ult. 30 dias, aptas y en camino por SKU)",
+ "periodo_7d": "reporte rendimiento ML 14/12–21/12/2026 (8 dias, recalculado del reporte)",
  "dias_7d": 8,
  "nota": "ventas = Vtas ult 30 dias (solo publicaciones Full); ventas_7d = Vtas ult 7 dias (todas las publicaciones, incluye estimados por variante). Mapeo joya→producto confirmado por Agustin 16-oct-2026: 2 corazones→2cora_full, Nudo→nudo_full, Forever→forever_full, Estuche Puls Nudo (2XBRA-KNOT-ESTUCHE)→pulsnudo_full, Puls Nudo simple→pulsera_full, Puls Nudo X2→dblpulsnudo_full, 2XANILLO→anillo_full, 3XANILLO→anillo3_full, Puls 2cora→puls2cora_nf, Moñito, Unicornio, Martillo, Cadena. Frasquito y Pelota no tienen producto en la calculadora (van en 'fuera').",
  "ventas": {
-  "monito_full": 81,
-  "unicornio_full": 29,
-  "2cora_full": 371,
-  "nudo_full": 178,
-  "pulsnudo_full": 56,
+  "monito_full": 83,
+  "unicornio_full": 30,
+  "2cora_full": 400,
+  "nudo_full": 181,
+  "pulsnudo_full": 57,
   "pulsnudo3_full": 0,
   "pulsnudo4_full": 0,
-  "dblpulsnudo_full": 8,
-  "anillo_full": 47,
+  "dblpulsnudo_full": 11,
+  "anillo_full": 49,
   "anillo3_full": 8,
-  "forever_full": 242,
+  "forever_full": 252,
   "pulsera_full": 28,
   "pulsnino_prueba": 0,
-  "puls2cora_nf": 27,
-  "cadena_nf": 14,
+  "puls2cora_nf": 29,
+  "cadena_nf": 13,
   "martillo_full": 3
  },
  "ventas_7d": {
-  "monito_full": 32,
-  "unicornio_full": 16,
-  "2cora_full": 197,
-  "nudo_full": 93,
-  "pulsnudo_full": 11,
+  "monito_full": 34,
+  "unicornio_full": 15,
+  "2cora_full": 214,
+  "nudo_full": 91,
+  "pulsnudo_full": 13,
   "pulsnudo3_full": 0,
   "pulsnudo4_full": 0,
   "dblpulsnudo_full": 8,
-  "anillo_full": 24,
+  "anillo_full": 22,
   "anillo3_full": 2,
-  "forever_full": 117,
-  "pulsera_full": 14,
+  "forever_full": 122,
+  "pulsera_full": 12,
   "pulsnino_prueba": 0,
-  "puls2cora_nf": 16,
-  "cadena_nf": 8,
+  "puls2cora_nf": 18,
+  "cadena_nf": 9,
   "martillo_full": 0
  },
  "stock": {
   "monito_full": {
-   "aptas": 66,
+   "aptas": 63,
    "camino": 0
   },
   "unicornio_full": {
-   "aptas": 29,
+   "aptas": 28,
    "camino": 6
   },
   "2cora_full": {
-   "aptas": 381,
+   "aptas": 350,
    "camino": 163
   },
   "nudo_full": {
-   "aptas": 168,
+   "aptas": 161,
    "camino": 150
   },
   "pulsnudo_full": {
-   "aptas": 174,
+   "aptas": 172,
    "camino": 42
   },
   "pulsnudo3_full": {
@@ -71,11 +71,11 @@
    "camino": 0
   },
   "dblpulsnudo_full": {
-   "aptas": 5,
+   "aptas": 4,
    "camino": 18
   },
   "anillo_full": {
-   "aptas": 49,
+   "aptas": 47,
    "camino": 54
   },
   "anillo3_full": {
@@ -83,7 +83,7 @@
    "camino": 22
   },
   "forever_full": {
-   "aptas": 278,
+   "aptas": 264,
    "camino": 192
   },
   "pulsera_full": {
@@ -95,11 +95,11 @@
    "camino": 0
   },
   "puls2cora_nf": {
-   "aptas": 15,
+   "aptas": 13,
    "camino": 24
   },
   "cadena_nf": {
-   "aptas": 4,
+   "aptas": 3,
    "camino": 12
   },
   "martillo_full": {
@@ -113,9 +113,9 @@
     "sku": "COLLARMOÑO-HIJA-MAMAYPAPA-NIÑA",
     "nicho": "",
     "full": true,
-    "v30": 24,
-    "v7": 7,
-    "aptas": 11,
+    "v30": 26,
+    "v7": 9,
+    "aptas": 9,
     "camino": 0
    },
    {
@@ -132,8 +132,8 @@
     "nicho": "",
     "full": true,
     "v30": 14,
-    "v7": 3,
-    "aptas": 14,
+    "v7": 4,
+    "aptas": 13,
     "camino": 0
    },
    {
@@ -150,7 +150,7 @@
     "nicho": "",
     "full": true,
     "v30": 5,
-    "v7": 4,
+    "v7": 3,
     "aptas": 3,
     "camino": 0
    },
@@ -187,9 +187,9 @@
     "sku": "COLLARUNICORNIO-PIX-HMAMAPAPA01",
     "nicho": "",
     "full": true,
-    "v30": 11,
-    "v7": 6,
-    "aptas": 3,
+    "v30": 12,
+    "v7": 7,
+    "aptas": 2,
     "camino": 6
    },
    {
@@ -197,7 +197,7 @@
     "nicho": "",
     "full": true,
     "v30": 10,
-    "v7": 6,
+    "v7": 5,
     "aptas": 7,
     "camino": 0
    },
@@ -206,7 +206,7 @@
     "nicho": "",
     "full": true,
     "v30": 5,
-    "v7": 3,
+    "v7": 2,
     "aptas": 7,
     "camino": 0
    },
@@ -234,62 +234,62 @@
     "sku": "COLLARCORAZONES-ROSA-EX06MV",
     "nicho": "Mujer",
     "full": true,
-    "v30": 94,
-    "v7": 59,
-    "aptas": 142,
+    "v30": 107,
+    "v7": 68,
+    "aptas": 129,
     "camino": 30
    },
    {
     "sku": "COLLARCORAZONES-FRI-HM01",
     "nicho": "Hija",
     "full": true,
-    "v30": 59,
-    "v7": 27,
-    "aptas": 11,
+    "v30": 65,
+    "v7": 26,
+    "aptas": 8,
     "camino": 42
-   },
-   {
-    "sku": "COLLACORAZONES-PIX-HMAMAPAPA01",
-    "nicho": "Hija",
-    "full": true,
-    "v30": 36,
-    "v7": 17,
-    "aptas": 24,
-    "camino": 12
    },
    {
     "sku": "COLLARCORAZONES-VIK-HP18",
     "nicho": "Hija",
     "full": true,
-    "v30": 36,
-    "v7": 16,
-    "aptas": 24,
+    "v30": 38,
+    "v7": 17,
+    "aptas": 23,
     "camino": 12
    },
    {
     "sku": "COLLARCORAZONES-PIX-HM01",
     "nicho": "Hija",
     "full": true,
-    "v30": 33,
-    "v7": 11,
-    "aptas": 26,
+    "v30": 36,
+    "v7": 15,
+    "aptas": 21,
     "camino": 25
+   },
+   {
+    "sku": "COLLACORAZONES-PIX-HMAMAPAPA01",
+    "nicho": "Hija",
+    "full": true,
+    "v30": 35,
+    "v7": 17,
+    "aptas": 24,
+    "camino": 12
    },
    {
     "sku": "COLLARCORAZONES-WHITE-08MV-NUDO",
     "nicho": "Mujer",
     "full": true,
-    "v30": 32,
-    "v7": 19,
-    "aptas": 38,
+    "v30": 34,
+    "v7": 23,
+    "aptas": 33,
     "camino": 0
    },
    {
     "sku": "COLLARCORAZONES-LEON4-HP20",
     "nicho": "Hija",
     "full": true,
-    "v30": 26,
-    "v7": 16,
+    "v30": 27,
+    "v7": 14,
     "aptas": 4,
     "camino": 12
    },
@@ -297,18 +297,18 @@
     "sku": "COLLACORAZONES-INCREIBLE-COLLAR2CORA",
     "nicho": "Amiga",
     "full": true,
-    "v30": 19,
-    "v7": 8,
-    "aptas": 38,
+    "v30": 21,
+    "v7": 9,
+    "aptas": 36,
     "camino": 0
    },
    {
     "sku": "COLLACORAZONES-BLANCO-EX05ES",
     "nicho": "Pareja",
     "full": true,
-    "v30": 17,
-    "v7": 12,
-    "aptas": 33,
+    "v30": 18,
+    "v7": 14,
+    "aptas": 31,
     "camino": 0
    },
    {
@@ -316,7 +316,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 14,
-    "v7": 7,
+    "v7": 6,
     "aptas": 0,
     "camino": 24
    },
@@ -425,8 +425,8 @@
     "sku": "COLLARNUDO-VIK-HP18",
     "nicho": "Hija",
     "full": true,
-    "v30": 50,
-    "v7": 25,
+    "v30": 48,
+    "v7": 24,
     "aptas": 0,
     "camino": 42
    },
@@ -434,54 +434,54 @@
     "sku": "COLLARNUDO-LEON4-HP20",
     "nicho": "Hija",
     "full": true,
-    "v30": 29,
-    "v7": 15,
-    "aptas": 31,
+    "v30": 32,
+    "v7": 14,
+    "aptas": 28,
     "camino": 24
    },
    {
     "sku": "COLLARNUDO-PIX-HMAMAPAPA01",
     "nicho": "Hija",
     "full": true,
-    "v30": 21,
+    "v30": 22,
     "v7": 10,
-    "aptas": 5,
+    "aptas": 4,
     "camino": 30
-   },
-   {
-    "sku": "CUMPLE-GENERICO",
-    "nicho": "Cumple",
-    "full": true,
-    "v30": 16,
-    "v7": 8,
-    "aptas": 13,
-    "camino": 12
    },
    {
     "sku": "COLLARNUDO-PIX-HM01",
     "nicho": "Hija",
     "full": true,
     "v30": 16,
-    "v7": 8,
+    "v7": 7,
     "aptas": 9,
+    "camino": 12
+   },
+   {
+    "sku": "CUMPLE-GENERICO",
+    "nicho": "Cumple",
+    "full": true,
+    "v30": 15,
+    "v7": 7,
+    "aptas": 12,
     "camino": 12
    },
    {
     "sku": "COLLARNUDO-BLANC-MAHI06-GRACIAS",
     "nicho": "Mama",
     "full": true,
-    "v30": 12,
+    "v30": 13,
     "v7": 8,
-    "aptas": 10,
+    "aptas": 9,
     "camino": 6
    },
    {
     "sku": "COLLARNUDO-BLANCO-EX05ES",
     "nicho": "Pareja",
     "full": true,
-    "v30": 9,
-    "v7": 9,
-    "aptas": 12,
+    "v30": 10,
+    "v7": 10,
+    "aptas": 11,
     "camino": 6
    },
    {
@@ -506,7 +506,7 @@
     "sku": "COLLARNUDO-FRI-HM01",
     "nicho": "Hija",
     "full": true,
-    "v30": 3,
+    "v30": 4,
     "v7": 4,
     "aptas": 2,
     "camino": 3
@@ -530,21 +530,21 @@
     "camino": 3
    },
    {
-    "sku": "CUMPLE-40",
-    "nicho": "Cumple",
-    "full": true,
-    "v30": 2,
-    "v7": 0,
-    "aptas": 8,
-    "camino": 0
-   },
-   {
     "sku": "COLLARNUDO-ADORADA-MH07",
     "nicho": "Mama",
     "full": true,
     "v30": 1,
     "v7": 1,
     "aptas": 7,
+    "camino": 0
+   },
+   {
+    "sku": "CUMPLE-40",
+    "nicho": "Cumple",
+    "full": true,
+    "v30": 1,
+    "v7": 0,
+    "aptas": 8,
     "camino": 0
    },
    {
@@ -561,7 +561,7 @@
     "nicho": "",
     "full": true,
     "v30": 0,
-    "v7": 2,
+    "v7": 3,
     "aptas": 0,
     "camino": 12
    },
@@ -589,9 +589,9 @@
     "sku": "2XBRA-KNOT-ESTUCHE",
     "nicho": "Amiga",
     "full": true,
-    "v30": 54,
-    "v7": 10,
-    "aptas": 166,
+    "v30": 55,
+    "v7": 12,
+    "aptas": 164,
     "camino": 30
    },
    {
@@ -629,9 +629,9 @@
     "sku": "BRA-KNOT-MAMA-HIJAX2",
     "nicho": "Mama",
     "full": true,
-    "v30": 6,
+    "v30": 9,
     "v7": 6,
-    "aptas": 3,
+    "aptas": 2,
     "camino": 12
    },
    {
@@ -649,9 +649,9 @@
     "sku": "2XANILLO-ESTUCHE",
     "nicho": "Amiga",
     "full": true,
-    "v30": 26,
-    "v7": 15,
-    "aptas": 16,
+    "v30": 28,
+    "v7": 13,
+    "aptas": 14,
     "camino": 54
    },
    {
@@ -680,52 +680,52 @@
     "sku": "CORADORADO-ROSA-EX06MV",
     "nicho": "Mujer",
     "full": true,
-    "v30": 109,
-    "v7": 52,
-    "aptas": 96,
+    "v30": 114,
+    "v7": 54,
+    "aptas": 92,
     "camino": 72
    },
    {
     "sku": "CORAPLATEADO-ROSA-EX06MV",
     "nicho": "Mujer",
     "full": true,
-    "v30": 26,
+    "v30": 29,
     "v7": 14,
-    "aptas": 25,
+    "aptas": 22,
     "camino": 24
    },
    {
     "sku": "CORADORADO-GOLD-MUJER",
     "nicho": "Mujer",
     "full": true,
-    "v30": 23,
-    "v7": 8,
-    "aptas": 27,
+    "v30": 22,
+    "v7": 9,
+    "aptas": 25,
     "camino": 12
+   },
+   {
+    "sku": "CORAPLATEADO-GOLD-MUJER",
+    "nicho": "Mujer",
+    "full": true,
+    "v30": 19,
+    "v7": 11,
+    "aptas": 8,
+    "camino": 18
    },
    {
     "sku": "CORADORADO-BLANCO-EX05ES",
     "nicho": "Mujer",
     "full": true,
     "v30": 19,
-    "v7": 6,
+    "v7": 5,
     "aptas": 17,
     "camino": 36
-   },
-   {
-    "sku": "CORAPLATEADO-GOLD-MUJER",
-    "nicho": "Mujer",
-    "full": true,
-    "v30": 17,
-    "v7": 10,
-    "aptas": 10,
-    "camino": 18
    },
    {
     "sku": "CORADORADO-GOLD-FUTURA",
     "nicho": "Mujer",
     "full": true,
-    "v30": 12,
+    "v30": 11,
     "v7": 5,
     "aptas": 21,
     "camino": 0
@@ -734,9 +734,18 @@
     "sku": "CORAPLATEADO-BLANCO-EX05ES",
     "nicho": "Mujer",
     "full": true,
-    "v30": 9,
+    "v30": 10,
+    "v7": 6,
+    "aptas": 14,
+    "camino": 0
+   },
+   {
+    "sku": "CORAPLATEADO-GOLD-FUTURA",
+    "nicho": "Mujer",
+    "full": true,
+    "v30": 6,
     "v7": 4,
-    "aptas": 15,
+    "aptas": 11,
     "camino": 0
    },
    {
@@ -744,26 +753,26 @@
     "nicho": "Mama",
     "full": true,
     "v30": 6,
-    "v7": 3,
+    "v7": 2,
     "aptas": 4,
     "camino": 6
    },
    {
-    "sku": "CORAPLATEADO-GOLD-FUTURA",
-    "nicho": "Mujer",
+    "sku": "CORADORADO-ROSA-EX06MV-MADERA",
+    "nicho": "",
     "full": true,
-    "v30": 5,
-    "v7": 3,
+    "v30": 3,
+    "v7": 5,
     "aptas": 12,
-    "camino": 0
+    "camino": 15
    },
    {
     "sku": "CORAPLATEADO-ROSA-EX06MV-MADERA",
     "nicho": "",
     "full": true,
     "v30": 3,
-    "v7": 3,
-    "aptas": 12,
+    "v7": 4,
+    "aptas": 11,
     "camino": 0
    },
    {
@@ -774,15 +783,6 @@
     "v7": 1,
     "aptas": 2,
     "camino": 6
-   },
-   {
-    "sku": "CORADORADO-ROSA-EX06MV-MADERA",
-    "nicho": "",
-    "full": true,
-    "v30": 2,
-    "v7": 6,
-    "aptas": 12,
-    "camino": 15
    },
    {
     "sku": "CORAPLATEADO-MAMA-PLURAL",
@@ -824,7 +824,7 @@
     "sku": "CORADORADO-MAMA-HIJA2",
     "nicho": "Mama",
     "full": true,
-    "v30": 1,
+    "v30": 0,
     "v7": 0,
     "aptas": 5,
     "camino": 0
@@ -863,7 +863,7 @@
     "nicho": "Mama",
     "full": true,
     "v30": 1,
-    "v7": 2,
+    "v7": 1,
     "aptas": 8,
     "camino": 0
    },
@@ -890,7 +890,7 @@
     "nicho": "Mama",
     "full": true,
     "v30": 0,
-    "v7": 1,
+    "v7": 0,
     "aptas": 5,
     "camino": 0
    }
@@ -910,18 +910,18 @@
     "sku": "PULSERA2CORAS-AMIGA-2HEARTS",
     "nicho": "Amiga",
     "full": true,
-    "v30": 8,
+    "v30": 9,
     "v7": 5,
-    "aptas": 7,
+    "aptas": 6,
     "camino": 12
    },
    {
     "sku": "PULSERA2CORAS-INCREIBLE-2HEARTS",
     "nicho": "",
     "full": true,
-    "v30": 4,
-    "v7": 2,
-    "aptas": 5,
+    "v30": 5,
+    "v7": 3,
+    "aptas": 4,
     "camino": 0
    },
    {
@@ -929,7 +929,7 @@
     "nicho": "Mama",
     "full": true,
     "v30": 3,
-    "v7": 1,
+    "v7": 2,
     "aptas": 3,
     "camino": 0
    }
@@ -939,9 +939,9 @@
     "sku": "CAD-HOM-05",
     "nicho": "",
     "full": true,
-    "v30": 14,
-    "v7": 8,
-    "aptas": 1,
+    "v30": 13,
+    "v7": 9,
+    "aptas": 0,
     "camino": 12
    },
    {
@@ -1002,12 +1002,12 @@
   {
    "joya": "Cora Te amo",
    "v30": 0,
-   "v7": 14
+   "v7": 15
   },
   {
    "joya": "Pulsera Nudo",
    "v30": 0,
-   "v7": 5
+   "v7": 6
   },
   {
    "joya": "Pelota",
