@@ -9,6 +9,7 @@
   "monito_full": 86,
   "unicornio_full": 31,
   "2cora_full": 467,
+  "teamo_full": 0,
   "nudo_full": 205,
   "pulsnudo_full": 66,
   "pulsnudo3_full": 0,
@@ -27,6 +28,7 @@
   "monito_full": 33,
   "unicornio_full": 13,
   "2cora_full": 249,
+  "teamo_full": 13,
   "nudo_full": 100,
   "pulsnudo_full": 20,
   "pulsnudo3_full": 0,
@@ -53,6 +55,10 @@
   "2cora_full": {
    "aptas": 345,
    "camino": 293
+  },
+  "teamo_full": {
+   "aptas": 0,
+   "camino": 48
   },
   "nudo_full": {
    "aptas": 209,
@@ -244,7 +250,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 74,
-    "v7": 29,
+    "v7": 30,
     "aptas": 24,
     "camino": 15
    },
@@ -262,7 +268,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 40,
-    "v7": 18,
+    "v7": 16,
     "aptas": 32,
     "camino": 0
    },
@@ -271,7 +277,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 39,
-    "v7": 18,
+    "v7": 16,
     "aptas": 20,
     "camino": 12
    },
@@ -280,7 +286,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 37,
-    "v7": 14,
+    "v7": 15,
     "aptas": 30,
     "camino": 12
    },
@@ -289,7 +295,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 28,
-    "v7": 11,
+    "v7": 12,
     "aptas": 2,
     "camino": 12
    },
@@ -316,7 +322,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 14,
-    "v7": 5,
+    "v7": 6,
     "aptas": 12,
     "camino": 12
    },
@@ -420,13 +426,42 @@
     "camino": 0
    }
   ],
+  "teamo_full": [
+   {
+    "sku": "CORADOBLE-ROSA-EX06MV",
+    "nicho": "",
+    "full": true,
+    "v30": 0,
+    "v7": 8,
+    "aptas": 0,
+    "camino": 24
+   },
+   {
+    "sku": "CORADOBLE-WHITE-08MV",
+    "nicho": "",
+    "full": true,
+    "v30": 0,
+    "v7": 3,
+    "aptas": 0,
+    "camino": 12
+   },
+   {
+    "sku": "CORADOBLE-BLANCO-EX05ES",
+    "nicho": "",
+    "full": true,
+    "v30": 0,
+    "v7": 2,
+    "aptas": 0,
+    "camino": 12
+   }
+  ],
   "nudo_full": [
    {
     "sku": "COLLARNUDO-VIK-HP18",
     "nicho": "Hija",
     "full": true,
     "v30": 50,
-    "v7": 22,
+    "v7": 23,
     "aptas": 25,
     "camino": 15
    },
@@ -435,7 +470,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 39,
-    "v7": 16,
+    "v7": 18,
     "aptas": 32,
     "camino": 12
    },
@@ -462,7 +497,7 @@
     "nicho": "Mama",
     "full": true,
     "v30": 15,
-    "v7": 8,
+    "v7": 10,
     "aptas": 6,
     "camino": 6
    },
@@ -507,7 +542,7 @@
     "nicho": "Hija",
     "full": true,
     "v30": 5,
-    "v7": 5,
+    "v7": 2,
     "aptas": 1,
     "camino": 3
    },
@@ -521,15 +556,6 @@
     "camino": 0
    },
    {
-    "sku": "COLLARNUDO-GIR-MAMAHIJOS",
-    "nicho": "Mama",
-    "full": true,
-    "v30": 3,
-    "v7": 2,
-    "aptas": 1,
-    "camino": 3
-   },
-   {
     "sku": "COLLARNUDO-WHITE-08MV-NUDO",
     "nicho": "Pareja",
     "full": true,
@@ -537,6 +563,15 @@
     "v7": 0,
     "aptas": 11,
     "camino": 0
+   },
+   {
+    "sku": "COLLARNUDO-GIR-MAMAHIJOS",
+    "nicho": "Mama",
+    "full": true,
+    "v30": 3,
+    "v7": 0,
+    "aptas": 1,
+    "camino": 3
    },
    {
     "sku": "COLLARNUDO-ADORADA-MH07",
@@ -902,7 +937,7 @@
     "nicho": "",
     "full": true,
     "v30": 12,
-    "v7": 7,
+    "v7": 6,
     "aptas": 0,
     "camino": 12
    },
@@ -920,7 +955,7 @@
     "nicho": "",
     "full": true,
     "v30": 8,
-    "v7": 3,
+    "v7": 4,
     "aptas": 1,
     "camino": 0
    },
@@ -994,11 +1029,6 @@
   ]
  },
  "fuera": [
-  {
-   "joya": "Cora Te amo",
-   "v30": 0,
-   "v7": 13
-  },
   {
    "joya": "Frasquito",
    "v30": 18,
